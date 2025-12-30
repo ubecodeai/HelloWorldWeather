@@ -1,0 +1,13 @@
+
+> hello-weather-world@1.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 340 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: use --host to expose
+Error: spawn xdg-open ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:286:19)
+    at onErrorNT (node:internal/child_process:484:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
