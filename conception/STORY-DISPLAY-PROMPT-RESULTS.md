@@ -4,9 +4,9 @@
 - **Type**: Story Card
 - **Storyboard**: HelloWorldWeather
 - **Card ID**: card-1765943031022
-- **Grid Position X**: 304
-- **Grid Position Y**: 1479
-- **Generated**: 12/30/2025, 7:59:44 AM
+- **Grid Position X**: 1345
+- **Grid Position Y**: 1102
+- **Generated**: 12/30/2025, 12:50:33 PM
 - **File**: STORY-DISPLAY-PROMPT-RESULTS.md
 
 ## Description
@@ -15,7 +15,11 @@ after the openweather API returns the results from the AI prompt, display the re
 ## Dependencies
 
 ### Upstream Dependencies
-_No upstream dependencies - this is a starting point in the flow._
+This story card depends on the following cards being completed first:
+
+| Card Title | Card ID | Connection ID | File Reference |
+|------------|---------|---------------|----------------|
+| send prompt data to openweather API | card-1765942941837 | conn-card-1765942941837-card-1765943031022-1767127831986 | [STORY-SEND-PROMPT-DATA-TO-OPENWEATHER-API.md](./STORY-SEND-PROMPT-DATA-TO-OPENWEATHER-API.md) |
 
 ### Downstream Impact
 _No downstream dependencies - this is an end point in the flow._
